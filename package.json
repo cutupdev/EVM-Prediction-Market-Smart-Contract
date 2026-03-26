@@ -1,0 +1,19 @@
+{
+  "name": "evm-prediction-market-smart-contract",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Polymarket-style binary prediction market (EVM): YES/NO tokens, split/merge, on-chain order book",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean",
+    "coverage": "hardhat coverage"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.0",
+    "typescript": "^5.6.3"
+  }
+}
