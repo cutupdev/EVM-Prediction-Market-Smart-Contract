@@ -1,0 +1,21 @@
+node_modules/
+cache/
+artifacts/
+typechain-types/
+coverage/
+coverage.json
+
+.env
+.env.local
+.env.*.local
+
+dist/
+*.log
+.DS_Store
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json.example
+
+hardhat-verify-cache.json
